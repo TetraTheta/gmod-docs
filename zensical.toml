@@ -1,0 +1,98 @@
+[project]
+site_name = "GModDocs"
+site_description = "A collection of documentations for all the add-ons I made for Garry's Mod"
+site_url = "https://gmoddocs.readthedocs.io/latest/"
+
+extra_javascript = [
+  "assets/javascripts/steam_workshop.js",
+]
+extra_css = [
+  "assets/stylesheets/steam_workshop.css",
+]
+
+# watch = ["includes"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "SC Tools" = [
+    "sctools/index.md",
+    { "Command" = "sctools/command.md" },
+    { "Console Variable" = "sctools/convar.md" },
+    { "Config" = "sctools/config.md" },
+    { "Entity" = "sctools/entity.md" },
+    { "Feature" = "sctools/feature.md" },
+    { "Module" = "sctools/module.md" },
+  ] },
+  { "SC Turret" = "turret/index.md" },
+  { "SC Weapons" = [
+    "weapons/index.md",
+    { "Admin Weapons" = "weapons/scaw.md" },
+    { "Weapons" = "weapons/scw.md" },
+  ] },
+  { "Silenced ULib/ULX" = "silenced/index.md" },
+  { "Mod Port" = "modport/index.md" },
+]
+
+[project.theme]
+# variant = "classic"
+language = "en"
+# logo = "assets/images/logo.svg"
+features = [
+  "navigation.instant",
+  "navigation.instant.progress",
+  "navigation.instant.prefetch",
+  "navigation.tracking",
+  "navigation.tabs",
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.path",
+  "navigation.indexes",
+  "toc.follow",
+  # "toc.integrate",
+  "navigation.top",
+  "search.suggest",
+  "search.highlight",
+  "header.autohide",
+  "navigation.footer",
+]
+
+[project.theme.icon]
+logo = "fontawesome/solid/gear"
+
+[project.theme.palette]
+scheme = "slate"
+primary = "indigo"
+accent = "light green"
+
+[project.plugins.social]
+cards_layout_options = { background_color = "#14151A" }
+
+[project.plugins.search]
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+toc.slugify.object = "pymdownx.slugs.slugify"
+toc.slugify.kwds.case = "lower"
+tables = {}
+pymdownx.superfences = {}
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.mark = {}
+pymdownx.tilde = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.highlight.auto_title = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.smartsymbols = {}
+pymdownx.snippets = {}

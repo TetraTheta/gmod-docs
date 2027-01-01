@@ -5,7 +5,7 @@ description = "Documentation site for Garry's Mod add-ons."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-  "mkdocs-material[imaging]==9.8.1",
+  "zensical==0.1.8",
 ]
 
 [project.scripts]

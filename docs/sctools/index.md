@@ -40,6 +40,6 @@ sc_reload
 
 See [Config](config.md) for the file formats and default contents.
 
-!!! tip "Use the x86-64 beta branch"
+!!! tip "Use the `dev` beta branch"
 
-    The Garry's Mod x86-64 branch is strongly recommended. Most SC Tools features work on the main branch, but some compatibility behavior depends on engine features that are more reliable on x86-64.
+    The Garry's Mod `dev` branch is strongly recommended. Most SC Tools features work on the main branch, but some compatibility behavior depends on engine features that are more reliable on `dev`.

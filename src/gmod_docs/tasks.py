@@ -7,14 +7,14 @@ import sys
 
 
 def build() -> None:
-  """Build the static MkDocs site."""
-  raise SystemExit(_run_mkdocs(["build", *sys.argv[1:]]))
+  """Build the static Zensical site."""
+  raise SystemExit(_run_zensical(["build", *sys.argv[1:]]))
 
 
 def serve() -> None:
-  """Run the local MkDocs development server."""
-  raise SystemExit(_run_mkdocs(["serve", "-a", "localhost:44", *sys.argv[1:]]))
+  """Run the local Zensical development server."""
+  raise SystemExit(_run_zensical(["serve", "-a", "localhost:44", *sys.argv[1:]]))
 
 
-def _run_mkdocs(args: list[str]) -> int:
-  return subprocess.call([sys.executable, "-m", "mkdocs", *args])
+def _run_zensical(args: list[str]) -> int:
+  return subprocess.call([sys.executable, "-m", "zensical", *args])
